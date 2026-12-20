@@ -1,0 +1,372 @@
+$date
+	Sun Dec 20 05:07:25 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_controller $end
+$var wire 1 ! y $end
+$var wire 1 " invalid $end
+$var reg 1 # a $end
+$var reg 1 $ b $end
+$var reg 1 % clk $end
+$var reg 1 & en $end
+$var reg 1 ' exp $end
+$var reg 1 ( rst $end
+$var reg 1 ) valid $end
+$var integer 32 * fail [31:0] $end
+$var integer 32 + i [31:0] $end
+$var integer 32 , pass [31:0] $end
+$scope module dut $end
+$var wire 1 - _0_ $end
+$var wire 1 . _1_ $end
+$var wire 1 / _2_ $end
+$var wire 1 # a $end
+$var wire 1 $ b $end
+$var wire 1 % clk $end
+$var wire 1 & en $end
+$var wire 1 ( rst $end
+$var wire 1 0 \u_logic.a $end
+$var wire 1 1 \u_logic.b $end
+$var wire 1 2 \u_logic.en $end
+$var wire 1 3 \u_logic.valid $end
+$var wire 1 4 \u_logic.y_next $end
+$var wire 1 ) valid $end
+$var wire 1 5 y_next $end
+$var reg 1 " invalid $end
+$var reg 1 ! y $end
+$upscope $end
+$scope task apply $end
+$var reg 1 6 e $end
+$var reg 1 7 ia $end
+$var reg 1 8 ib $end
+$var reg 1 9 r $end
+$var reg 1 : v $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+1:
+09
+08
+07
+06
+05
+04
+13
+02
+01
+00
+0/
+1.
+0-
+b0 ,
+b0 +
+b0 *
+1)
+0(
+0'
+0&
+0%
+0$
+0#
+x"
+x!
+$end
+#5000
+0"
+0!
+1%
+#10000
+0%
+#15000
+1%
+#16000
+18
+11
+1$
+b1 +
+b1 ,
+#20000
+0%
+#25000
+1%
+#26000
+08
+17
+10
+1#
+01
+0$
+b10 +
+b10 ,
+#30000
+0%
+#35000
+1%
+#36000
+18
+11
+1$
+b11 +
+b11 ,
+#40000
+0%
+#45000
+1%
+#46000
+1-
+08
+07
+16
+12
+1&
+00
+0#
+01
+0$
+b100 +
+b100 ,
+#50000
+0%
+#55000
+1%
+#56000
+18
+11
+1$
+b101 +
+b101 ,
+#60000
+0%
+#65000
+1%
+#66000
+0.
+08
+17
+10
+1#
+01
+0$
+b110 +
+b110 ,
+#70000
+0%
+#75000
+1%
+#76000
+14
+15
+18
+11
+1$
+1'
+b111 +
+b111 ,
+#80000
+0%
+#85000
+1!
+1%
+#86000
+1.
+0-
+04
+05
+08
+07
+06
+19
+1(
+02
+0&
+00
+0#
+01
+0$
+0'
+b1000 +
+b1000 ,
+#90000
+0%
+#95000
+0!
+1%
+#96000
+18
+11
+1$
+b1001 +
+b1001 ,
+#100000
+0%
+#105000
+1%
+#106000
+08
+17
+10
+1#
+01
+0$
+b1010 +
+b1010 ,
+#110000
+0%
+#115000
+1%
+#116000
+18
+11
+1$
+b1011 +
+b1011 ,
+#120000
+0%
+#125000
+1%
+#126000
+1-
+08
+07
+16
+12
+1&
+00
+0#
+01
+0$
+b1100 +
+b1100 ,
+#130000
+0%
+#135000
+1%
+#136000
+18
+11
+1$
+b1101 +
+b1101 ,
+#140000
+0%
+#145000
+1%
+#146000
+0.
+08
+17
+10
+1#
+01
+0$
+b1110 +
+b1110 ,
+#150000
+0%
+#155000
+1%
+#156000
+14
+15
+18
+11
+1$
+b1111 +
+b1111 ,
+#160000
+0%
+#165000
+1%
+#166000
+09
+b10000 +
+b10000 ,
+#170000
+0(
+0%
+#175000
+1!
+1%
+#176000
+0:
+#180000
+04
+05
+1.
+1/
+0-
+03
+0)
+0%
+#185000
+1"
+0!
+1%
+#186000
+1:
+#190000
+14
+15
+0.
+0/
+1-
+13
+1)
+0%
+#195000
+1!
+0"
+1%
+#196000
+19
+#200000
+1(
+0%
+#205000
+0!
+1%
+#206000
+08
+07
+06
+09
+#210000
+1.
+04
+05
+0-
+01
+0$
+00
+0#
+02
+0&
+0(
+0%
+#215000
+1%
+#220000
+14
+15
+0.
+1-
+11
+1$
+10
+1#
+12
+1&
+0%
+#225000
+1!
+1%
+#226000

@@ -1,0 +1,5 @@
+read_verilog src/controller.v
+synth -flatten -top controller
+check
+stat
+write_verilog -noattr netlist/controller_synth.v

@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input: rst=0 en=1 a=1 b=1 valid=1,y=1 invalid=0,y=1 invalid=0,PASS,evidence/rtl_simulation_log.txt (V01) and evidence/waveform.png
+T02,Missing input: valid=0 with en=1 a=1 b=1 rst=0,y=0 invalid=1 (missing input flagged and not used),y=0 invalid=1,PASS,evidence/rtl_simulation_log.txt (V02) and evidence/waveform.png
+T03,Constraint violation: rst=1 while en=1 a=1 b=1 (previous y was 1; reset must win),y=0 invalid=0,y=0 invalid=0,PASS,evidence/rtl_simulation_log.txt (V03) and evidence/waveform.png
+T04,Full truth table: all 16 rows of practice-data.csv on the RTL design,16/16 rows match expected_output,16/16 rows match,PASS,evidence/rtl_simulation_log.txt (T01..T16)
+T05,Registered behaviour: inputs change between clock edges; y must update only at the rising edge,y=0 before the edge and y=1 after the edge,y=0 before the edge and y=1 after the edge,PASS,evidence/rtl_simulation_log.txt (V04a V04b)
+T06,Synthesizability: Yosys synthesis then the same testbench on the gate-level netlist,Synthesis reports 0 problems and netlist results equal RTL results (21/21 checks),0 problems; netlist log identical to RTL log (21/21 PASS),PASS,evidence/synthesis_log.txt and evidence/netlist_simulation_log.txt

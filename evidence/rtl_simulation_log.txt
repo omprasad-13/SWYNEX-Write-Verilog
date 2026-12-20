@@ -1,0 +1,26 @@
+VCD info: dumpfile sim/waves.vcd opened for output.
+=== Part 1: full truth table from practice-data.csv (valid=1) ===
+T01 rst=0 en=0 a=0 b=0 | expected=0 observed=0 | PASS
+T02 rst=0 en=0 a=0 b=1 | expected=0 observed=0 | PASS
+T03 rst=0 en=0 a=1 b=0 | expected=0 observed=0 | PASS
+T04 rst=0 en=0 a=1 b=1 | expected=0 observed=0 | PASS
+T05 rst=0 en=1 a=0 b=0 | expected=0 observed=0 | PASS
+T06 rst=0 en=1 a=0 b=1 | expected=0 observed=0 | PASS
+T07 rst=0 en=1 a=1 b=0 | expected=0 observed=0 | PASS
+T08 rst=0 en=1 a=1 b=1 | expected=1 observed=1 | PASS
+T09 rst=1 en=0 a=0 b=0 | expected=0 observed=0 | PASS
+T10 rst=1 en=0 a=0 b=1 | expected=0 observed=0 | PASS
+T11 rst=1 en=0 a=1 b=0 | expected=0 observed=0 | PASS
+T12 rst=1 en=0 a=1 b=1 | expected=0 observed=0 | PASS
+T13 rst=1 en=1 a=0 b=0 | expected=0 observed=0 | PASS
+T14 rst=1 en=1 a=0 b=1 | expected=0 observed=0 | PASS
+T15 rst=1 en=1 a=1 b=0 | expected=0 observed=0 | PASS
+T16 rst=1 en=1 a=1 b=1 | expected=0 observed=0 | PASS
+=== Part 2: validation cases ===
+V01 normal (rst=0 en=1 a=1 b=1 valid=1)   expected y=1 inv=0 | observed y=1 inv=0 | PASS
+V02 missing input (valid=0, en=a=b=1)     expected y=0 inv=1 | observed y=0 inv=1 | PASS
+V03 reset while en=a=b=1 (y was 1)        expected y=0 inv=0 | observed y=0 inv=0 | PASS
+V04a inputs changed before clock edge     expected y=0 (old) | observed y=0 | PASS
+V04b after rising clock edge              expected y=1       | observed y=1 | PASS
+=== Summary: truth-table PASS=16 FAIL=0 ===
+src/tb_controller.v:57: $finish called at 226000 (1ps)
